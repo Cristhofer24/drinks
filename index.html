@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morir Soñando - Relief Aid Fundraiser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Morir Soñando</h1>
+            <p class="hero-subtitle">Supporting Relief Aid Through Community Unity</p>
+            <p class="hero-description">Every glass counts. Every glass strengthens our community and helps those in need.</p>
+            <div class="price-badge">
+                <span class="price">$0.60</span>
+                <span class="price-label">per glass</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img/Morir_Sonando.jpg" alt="Morir Soñando" id="mainImage">
+                </div>
+                <div class="about-text">
+                    <h2>Our Mission</h2>
+                    <p>We're raising the highest possible amount for <strong>Relief Aid</strong> through the sale of our refreshing drink, <strong>Morir Soñando</strong>. This initiative actively engages our neighborhood and strengthens community unity and support.</p>
+                    <p>Every glass you purchase directly contributes to providing essential relief aid to those who need it most. Together, we're building a stronger, more supportive community where neighbors help neighbors.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">🍹</span>
+                            <span>Refreshing & Delicious</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">❤️</span>
+                            <span>Made with Love</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🤝</span>
+                            <span>Strengthening Community</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="donation-section">
+        <div class="container">
+            <h2 class="section-title">Support Relief Aid</h2>
+            <p class="section-subtitle">Every glass makes a difference. Choose how many glasses you'd like to support:</p>
+            
+            <div class="donation-options">
+                <div class="donation-card" data-vasos="1">
+                    <div class="donation-amount">$0.60</div>
+                    <div class="donation-label">1 Glass</div>
+                </div>
+                <div class="donation-card" data-vasos="5">
+                    <div class="donation-amount">$3.00</div>
+                    <div class="donation-label">5 Glasses</div>
+                    <div class="donation-badge">Popular</div>
+                </div>
+                <div class="donation-card" data-vasos="10">
+                    <div class="donation-amount">$6.00</div>
+                    <div class="donation-label">10 Glasses</div>
+                </div>
+                <div class="donation-card" data-vasos="25">
+                    <div class="donation-amount">$15.00</div>
+                    <div class="donation-label">25 Glasses</div>
+                </div>
+                <div class="donation-card" data-vasos="50">
+                    <div class="donation-amount">$30.00</div>
+                    <div class="donation-label">50 Glasses</div>
+                </div>
+                <div class="donation-card" data-vasos="100">
+                    <div class="donation-amount">$60.00</div>
+                    <div class="donation-label">100 Glasses</div>
+                    <div class="donation-badge">Best Value</div>
+                </div>
+            </div>
+
+            <div class="custom-donation">
+                <label for="customVasos">Or enter a custom amount:</label>
+                <div class="custom-input-group">
+                    <input type="number" id="customVasos" placeholder="Number of glasses" min="1">
+                    <span class="equals">=</span>
+                    <span class="custom-amount" id="customAmount">$0.00</span>
+                </div>
+            </div>
+
+            <button class="donate-button" id="donateButton">
+                <span>Make a Donation</span>
+                <span class="button-icon">💝</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Your Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">🤝</div>
+                    <h3>Community Unity</h3>
+                    <p>Your support actively engages our neighborhood and strengthens the bonds that make our community strong and resilient.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">❤️</div>
+                    <h3>Relief Aid</h3>
+                    <p>Every purchase directly contributes to providing essential relief aid to those who need it most in our community.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">🌟</div>
+                    <h3>Maximum Impact</h3>
+                    <p>Together, we're raising the highest possible amount to make a real difference in the lives of those around us.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Morir Soñando - Relief Aid Fundraiser</p>
+            <p class="footer-note">Thank you for supporting our community and strengthening neighborhood unity</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">🎉</div>
+            <h2>Thank You for Your Support!</h2>
+            <p id="modalMessage">Your contribution makes a difference</p>
+            <button class="modal-button" id="closeModalBtn">Continue</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
